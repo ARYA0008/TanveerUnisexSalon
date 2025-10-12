@@ -1,38 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Tanveer Unisex Salon</title>
-  <style>
-    body { font-family: Arial, sans-serif; text-align:center; margin:0; padding:0; background:#fff8f0; color:#333; }
-    header { background:#f08c00; color:white; padding:30px 0; }
-    h1 { margin:0; }
-    section { padding:30px 20px; }
-    a.button { display:inline-block; padding:10px 20px; background:#f08c00; color:white; text-decoration:none; border-radius:5px; margin-top:10px; }
-    footer { background:#333; color:white; padding:15px 0; font-size:14px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanveer Unisex Salon</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Poppins',sans-serif;margin:0;background:#fff;color:#333}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 30px}
+header h1{font-size:16px}
+nav a{margin-left:15px;text-decoration:none;color:#555;font-weight:600;font-size:13px;transition:.3s}
+nav a:hover{color:#4CAF50}
+section{padding:40px 30px;font-size:13px}
+footer{text-align:center;padding:15px;font-size:12px;color:#999}
+
+/* Hero section */
+#hero{
+  display:flex;
+  align-items:flex-start;
+  background:#fdf2f0;
+  padding:60px 30px;
+  flex-wrap:wrap;
+  min-height:80vh;
+}
+#hero .left{
+  flex:1;
+  max-width:600px;
+  text-align:left;
+  margin-top:50px;
+}
+#hero .right{
+  flex:1;
+  display:flex;             /* make it a flex container */
+  justify-content:center;   /* center horizontally inside right div */
+  align-items:center;       /* center vertically inside right div */
+}
+#hero h1{font-size:28px;font-weight:700;margin-bottom:15px}
+#hero p{font-size:16px;color:#555;margin:0}
+/* Hero image */
+#hero img{
+  max-width:250px;
+  width:100%;
+  height:auto;
+  border-radius:10px;
+}
+
+/* About section */
+#about{
+  display:flex;
+  align-items:flex-start;
+  padding:40px 30px;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+#about .left{flex:1;max-width:600px;text-align:left;margin-right:20px}
+#about .right{flex:1;text-align:right}
+#about h2{font-size:20px;margin-bottom:15px}
+#about p{font-size:14px;line-height:1.6;margin-bottom:10px}
+#about p.bold{font-weight:700}
+#about img{width:90%;max-width:400px;border-radius:10px}
+
+/* Services */
+#services{padding:40px 30px;text-align:center}
+#services img{width:150px;border-radius:8px;margin-bottom:5px}
+
+/* Contact */
+#contact{text-align:center;padding:40px 30px}
+
+/* Responsive */
+@media(max-width:800px){
+  #hero,#about{flex-direction:column}
+  #hero .left,#about .left{max-width:100%;margin-right:0;margin-bottom:20px;text-align:left;margin-top:20px}
+  #hero .right,#about .right{max-width:100%;text-align:left;justify-content:flex-start;align-items:flex-start}
+}
+</style>
 </head>
 <body>
 
 <header>
   <h1>Tanveer Unisex Salon</h1>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
 </header>
 
-<section>
+<section id="hero">
+  <div class="left">
+    <h1>We are Passionate Beauticians and Makeup Artists Based in Jalandhar.</h1>
+    <p>Looking for the best beauty and spa services in town? Our team of experienced beauticians offers all the beauty services you’ve been waiting for.</p>
+  </div>
+  <div class="right">
+    <img src="https://i.postimg.cc/ZK6vwGrg/hero-pic-jpg.jpg" alt="Hero Image">
+  </div>
+</section>
+
+<section id="about">
+  <div class="left">
+    <h2>Who are we?</h2>
+    <p class="bold">We are a team of 8 certified beauty professionals with an extensive experience known to have covered major concerts and events in town.</p>
+    <p>We are known for the affordable and hassle-free services that we offer to all our clients who’ve been trusting us since years. So, if you are looking for a combination of reasonable and professional beauty services, you won’t regret coming to us. We’ve mastered the art of understanding client requirements and delivering the best.</p>
+  </div>
+  <div class="right">
+    <img src="https://i.postimg.cc/1zt2PkcQ/xxxyyyzzz.jpg" alt="About Image">
+  </div>
+</section>
+
+<section id="services">
   <h2>Our Services</h2>
-  <p>Haircuts | Hair Coloring | Facials</p>
-  <a href="mailto:info@tanveersalon.com" class="button">Book Now</a>
+  <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap">
+    <div style="text-align:center"><img src="https://i.postimg.cc/DwMkWfzF/cut.jpg" alt="Haircut"><p>Haircuts & Styling</p></div>
+    <div style="text-align:center"><img src="https://i.postimg.cc/MKLdVnyZ/fac.jpg" alt="Facial"><p>Facials & Skincare</p></div>
+    <div style="text-align:center"><img src="https://i.postimg.cc/kM1cP2Y9/mani.jpg" alt="Manicure"><p>Manicure & Pedicure</p></div>
+  </div>
 </section>
 
-<section>
+<section id="contact">
   <h2>Contact</h2>
-  <p>123 Main Street, Your City</p>
-  <p>Phone: 123-456-7890</p>
+  <p>Email: info@tanveersalon.com | Phone: +91 9876543210</p>
 </section>
 
-<footer>
-  &copy; 2025 Tanveer Unisex Salon
-</footer>
+<footer>&copy; 2025 Tanveer Unisex Salon</footer>
 
 </body>
 </html>
